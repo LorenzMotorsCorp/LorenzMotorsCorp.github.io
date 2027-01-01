@@ -773,6 +773,13 @@
     .nav-logo { gap: 8px; }
     .hero-meta { padding: 14px 18px; }
   }
+  .model-block { margin-top: 72px; }
+  .model-block .sketchfab-embed-wrapper { margin-top: 28px; }
+  .model-block iframe { display: block; width: 100%; aspect-ratio: 16 / 9; border: 1px solid var(--rule); background: var(--bg-alt); }
+  .model-block .model-credit { margin-top: 12px; font-size: 13px; color: var(--ink-dim); }
+  .model-block .model-credit a { color: var(--ink-mid); }
+  .model-block .model-credit a:hover { color: var(--accent); }
+  @media (max-width: 640px) { .model-block iframe { aspect-ratio: 4 / 5; } }
 </style>
 </head>
 <body>
@@ -872,6 +879,26 @@
              autoplay muted loop playsinline preload="metadata"
              aria-label="The red 1:15 scale Aeroboticarbon taking off from a dirt lot and climbing high above autumn trees"></video>
       <p class="vehicle-proof-cap">The 1:15 scale flight model, first outdoor flight, New Jersey</p>
+    </div>
+  </div>
+
+  <div class="model-block reveal">
+    <div class="vehicle-text">
+      <h2>The 2027 Aeroboticarbon, <em>up close.</em></h2>
+      <p>Press play, then drag to rotate and scroll or pinch to zoom. Open it in VR or AR from the viewer on supported devices.</p>
+    </div>
+    <div class="sketchfab-embed-wrapper">
+      <iframe
+        title="Lorenz Aeroboticarbon 2027"
+        src="https://sketchfab.com/models/115e7418ffa84bc4b2b8d8795e189535/embed"
+        loading="lazy"
+        allow="autoplay; fullscreen; xr-spatial-tracking"
+        allowfullscreen></iframe>
+      <p class="model-credit">
+        <a href="https://sketchfab.com/3d-models/lorenz-aeroboticarbon-2027-115e7418ffa84bc4b2b8d8795e189535" target="_blank" rel="noopener nofollow">Lorenz Aeroboticarbon 2027</a>
+        by <a href="https://sketchfab.com/peter-roman" target="_blank" rel="noopener nofollow">lorenz</a>
+        on <a href="https://sketchfab.com" target="_blank" rel="noopener nofollow">Sketchfab</a>
+      </p>
     </div>
   </div>
 </section>
